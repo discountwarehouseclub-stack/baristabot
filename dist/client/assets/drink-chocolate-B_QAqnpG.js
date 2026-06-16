@@ -1,0 +1,1 @@
+const s="/assets/drink-latte-CB3AVxEs.jpg",a="/assets/drink-cappuccino-CpYogAcO.jpg",n="/assets/drink-matcha-Cpfi0d8Q.jpg",t="/assets/drink-americano-DP5L5XHZ.jpg",c="/assets/drink-hazelnut-CYckvEgB.jpg",i="/assets/drink-chocolate-Db7ELlu0.jpg";export{a,t as b,n as c,s as d,c as e,i as f};
